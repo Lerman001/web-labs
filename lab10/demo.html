@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS-анимации — SteelMetriXX</title>
+    <link rel="stylesheet" href="css/normalize.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/demo.css">
+    <link rel="stylesheet" href="css/states.css">
+    <link rel="stylesheet" href="css/accessibility.css">
+</head>
+<body class="demo-page" id="home">
+    <a class="skip-link" href="#main-content">К основному содержанию</a>
+    <header>
+        <div class="wrapper">
+            <p class="brand">
+                <a class="brand-home" href="index.html#home">
+                    <img class="brand-image" src="images/brand-header.svg" alt="" width="260" height="52">
+                    <span class="sr-only">SteelMetriXX — главная страница</span>
+                </a>
+            </p>
+            <nav class="wide-nav" aria-label="Основное меню">
+                <ul>
+                    <li><a class="accent-link" href="index.html#home">Главная</a></li>
+                    <li><a class="accent-link" href="index.html#competencies">Компетенции</a></li>
+                    <li><a href="index.html#about">О компании</a></li>
+                    <li><a href="index.html#contacts">Контакты</a></li>
+                    <li><a href="form.html">Форма</a></li>
+                </ul>
+            </nav>
+            <a class="accent-link header-phone" href="tel:+78003027479">8 800 302 74 79</a>
+            <details class="mobile-menu">
+                <summary><span class="sr-only">Меню</span></summary>
+                <nav aria-label="Основное меню">
+                    <ul>
+                        <li><a class="accent-link" href="index.html#home">Главная</a></li>
+                        <li><a class="accent-link" href="index.html#competencies">Компетенции</a></li>
+                        <li><a href="index.html#about">О компании</a></li>
+                        <li><a href="index.html#contacts">Контакты</a></li>
+                        <li><a href="form.html">Форма</a></li>
+                    </ul>
+                </nav>
+            </details>
+        </div>
+    </header>
+
+    <main class="wrapper" id="main-content" tabindex="-1">
+        <h1>CSS-анимации</h1>
+
+        <section aria-labelledby="card-title">
+            <h2 id="card-title">Двусторонняя карточка</h2>
+            <p id="flip-help">Наведите курсор на карточку или отметьте переключатель, чтобы перевернуть её.</p>
+            <input class="flip-input sr-only" id="flip-toggle" type="checkbox" aria-describedby="flip-help flip-description">
+            <div class="flip-card">
+                <span class="flip-card-inner" aria-hidden="true">
+                    <span class="flip-face flip-front">
+                        <img src="images/pegas-agro.webp" alt="" width="412" height="260">
+                        <span>Завод Пегас Агро</span>
+                    </span>
+                    <span class="flip-face flip-back">
+                        <strong>Завод Пегас Агро</strong>
+                        <span>20 000 м²</span>
+                        <span>пгт. Стройкерамик, Самарская область</span>
+                    </span>
+                </span>
+            </div>
+            <label class="flip-toggle" for="flip-toggle">Показать оборот карточки</label>
+            <p class="sr-only" id="flip-description">Завод «Пегас Агро». Площадь завода 20 000 квадратных метров, посёлок Стройкерамик, Самарская область.</p>
+        </section>
+
+        <section aria-labelledby="strip-title">
+            <h2 id="strip-title">Бегущая строка проектов</h2>
+            <input class="motion-input sr-only" id="motion-toggle" type="checkbox">
+            <label class="motion-toggle" for="motion-toggle">Пауза бегущей строки</label>
+            <div class="project-strip" id="project-strip">
+                <div class="strip-track">
+                    <ul class="strip-items">
+                        <li><img src="images/exhibition-center.webp" alt="Торгово-выставочный центр" width="412" height="260"></li>
+                        <li><img src="images/poultry-houses.webp" alt="Птичники" width="412" height="260"></li>
+                        <li><img src="images/hangars.webp" alt="Комплекс ангаров" width="412" height="260"></li>
+                        <li><img src="images/galvanizing-plant.webp" alt="Завод по горячему цинкованию" width="412" height="260"></li>
+                        <li><img src="images/pegas-agro.webp" alt="Завод «Пегас Агро»" width="412" height="260"></li>
+                        <li><img src="images/barracks.webp" alt="Казармы" width="412" height="260"></li>
+                    </ul>
+                    <ul class="strip-items strip-copy" aria-hidden="true">
+                        <li><img src="images/exhibition-center.webp" alt="" width="412" height="260"></li>
+                        <li><img src="images/poultry-houses.webp" alt="" width="412" height="260"></li>
+                        <li><img src="images/hangars.webp" alt="" width="412" height="260"></li>
+                        <li><img src="images/galvanizing-plant.webp" alt="" width="412" height="260"></li>
+                        <li><img src="images/pegas-agro.webp" alt="" width="412" height="260"></li>
+                        <li><img src="images/barracks.webp" alt="" width="412" height="260"></li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="wrapper">
+            <div class="footer-main">
+                <div class="footer-brand">
+                    <p class="brand">
+                        <a class="brand-home" href="index.html#home">
+                            <img class="brand-image" src="images/brand-footer.svg" alt="" width="260" height="52">
+                                <span class="sr-only">SteelMetriXX — главная страница</span>
+                        </a>
+                    </p>
+                    <ul class="footer-socials">
+                        <li>
+                            <a href="https://t.me/steelmetrixxbot" target="_blank" rel="noopener">
+                                <img class="footer-icon" src="images/telegram.svg" alt="" width="25" height="25">
+                                Telegram
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://www.youtube.com/@SteelMetriXX" target="_blank" rel="noopener">
+                                <img class="footer-icon" src="images/youtube.svg" alt="" width="25" height="25">
+                                YouTube
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+
+                <nav aria-label="Меню в подвале">
+                    <ul>
+                        <li><a href="index.html#about">О компании</a></li>
+                        <li><a href="https://steelmetrixx.ru/technology/">Производственные технологии</a></li>
+                        <li><a class="accent-link" href="index.html#competencies">Выполненные проекты</a></li>
+                        <li><a href="index.html#contacts">Контакты</a></li>
+                        <li><a href="demo.html" aria-current="page">Анимации</a></li>
+                        <li><a href="grid.html">CSS Grid</a></li>
+                    </ul>
+                </nav>
+
+                <address>
+                    <a class="accent-link footer-phone" href="tel:+78003027479">8 (800) 302-74-79</a>
+                    <p>Звонок по России бесплатный</p>
+                    <a href="mailto:info@steelmetrixx.ru">
+                        <img class="footer-icon" src="images/mail.svg" alt="" width="25" height="25">
+                        info@steelmetrixx.ru
+                    </a>
+                    <p>
+                        <img class="footer-icon" src="images/location.svg" alt="" width="25" height="25">
+                        Оренбургская область, Оренбургский район, поселок Пригородный, ул. Зерновая, 2
+                    </p>
+                </address>
+            </div>
+
+            <div class="footer-meta">
+                <p><a href="https://steelmetrixx.ru/policy/" target="_blank" rel="noopener">Политика конфиденциальности</a></p>
+                <p><a href="https://steelmetrixx.ru/upload/presentation.pdf" target="_blank" rel="noopener">Презентация компании (PDF)</a></p>
+                <p><small>© ООО «SteelMetriXX» 2023</small></p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

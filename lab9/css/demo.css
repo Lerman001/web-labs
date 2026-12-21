@@ -1,0 +1,151 @@
+.demo-page main {
+    padding-block: 3rem;
+}
+
+.demo-page h1 {
+    margin-bottom: 1rem;
+}
+
+.flip-toggle,
+.motion-toggle {
+    color: var(--white);
+    background-color: var(--dark);
+    border: 1px solid var(--dark);
+}
+
+.flip-card {
+    display: block;
+    width: min(100%, 36rem);
+    padding: 0;
+    color: var(--white);
+    background: transparent;
+    border: 0;
+    perspective: 75rem;
+}
+
+.flip-card-inner {
+    display: grid;
+    aspect-ratio: 412 / 290;
+    transform-style: preserve-3d;
+    transition: transform 500ms ease;
+}
+
+.flip-input:checked ~ .flip-card .flip-card-inner {
+    transform: rotateY(180deg);
+}
+
+@media (hover: hover) {
+    .flip-card:hover .flip-card-inner {
+        transform: rotateY(180deg);
+    }
+}
+
+.flip-face {
+    display: grid;
+    grid-area: 1 / 1;
+    place-items: center;
+    text-align: center;
+    backface-visibility: hidden;
+}
+
+.flip-front {
+    grid-template-rows: minmax(0, 1fr) auto;
+    background-color: var(--dark);
+}
+
+.flip-front img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.flip-front span {
+    padding: 0.8rem;
+}
+
+.flip-back {
+    align-content: center;
+    gap: 0.8rem;
+    padding: 1.6rem;
+    background-color: #7e3621;
+    transform: rotateY(180deg);
+}
+
+.flip-toggle,
+.motion-toggle {
+    display: inline-block;
+    margin-block: 1.2rem;
+    padding: 0.8rem 1.4rem;
+    cursor: pointer;
+}
+
+.flip-input:checked ~ .flip-toggle,
+.motion-input:checked + .motion-toggle {
+    text-decoration: underline;
+    background-color: #7e3621;
+}
+
+.flip-input:focus-visible ~ .flip-toggle,
+.motion-input:focus-visible + .motion-toggle {
+    outline: 0.3rem solid #135eb5;
+    outline-offset: 0.3rem;
+}
+
+.project-strip {
+    overflow: hidden;
+    border: 1px solid var(--light-gray);
+}
+
+.strip-track {
+    display: flex;
+    width: max-content;
+    animation: move-strip 20s linear infinite;
+}
+
+.motion-input:checked ~ .project-strip .strip-track {
+    animation-play-state: paused;
+}
+
+.strip-items {
+    display: flex;
+    flex: none;
+    gap: 1.2rem;
+    margin: 0;
+    padding: 0 1.2rem 0 0;
+    list-style: none;
+}
+
+.strip-items img {
+    display: block;
+    width: clamp(11rem, 28vw, 23rem);
+    height: auto;
+}
+
+@keyframes move-strip {
+    to {
+        transform: translateX(-50%);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .flip-card-inner {
+        transition: none;
+    }
+
+    .strip-track {
+        width: 100%;
+        animation: none;
+    }
+
+    .strip-items {
+        flex-wrap: wrap;
+        width: 100%;
+        padding: 1.2rem;
+    }
+
+    .strip-copy,
+    .motion-input,
+    .motion-toggle {
+        display: none;
+    }
+}

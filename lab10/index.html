@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Выполненные проекты — SteelMetriXX</title>
+    <link rel="stylesheet" href="css/normalize.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/states.css">
+    <link rel="stylesheet" href="css/accessibility.css">
+</head>
+<body id="home">
+    <a class="skip-link" href="#main-content">К основному содержанию</a>
+    <header>
+        <div class="wrapper">
+            <p class="brand">
+                <a class="brand-home" href="#home">
+                    <img class="brand-image" src="images/brand-header.svg" alt="" width="260" height="52">
+                    <span class="sr-only">SteelMetriXX — главная страница</span>
+                </a>
+            </p>
+            <nav class="wide-nav" aria-label="Основное меню">
+                <ul>
+                    <li><a class="accent-link" href="#home">Главная</a></li>
+                    <li><a class="accent-link" href="#competencies">Компетенции</a></li>
+                    <li><a href="#about">О компании</a></li>
+                    <li><a href="#contacts">Контакты</a></li>
+                    <li><a href="form.html">Форма</a></li>
+                </ul>
+            </nav>
+            <a class="accent-link header-phone" href="tel:+78003027479">8 800 302 74 79</a>
+            <details class="mobile-menu">
+                <summary><span class="sr-only">Меню</span></summary>
+                <nav aria-label="Основное меню">
+                    <ul>
+                        <li><a class="accent-link" href="#home">Главная</a></li>
+                        <li><a class="accent-link" href="#competencies">Компетенции</a></li>
+                        <li><a href="#about">О компании</a></li>
+                        <li><a href="#contacts">Контакты</a></li>
+                        <li><a href="form.html">Форма</a></li>
+                    </ul>
+                </nav>
+            </details>
+        </div>
+    </header>
+
+    <main id="main-content" tabindex="-1">
+        <section class="hero">
+            <img class="hero-photo" src="images/hero.webp"
+                 srcset="images/hero-small.webp 768w, images/hero.webp 2560w" sizes="100vw"
+                 alt="" width="2560" height="938" fetchpriority="high">
+            <div class="wrapper">
+                <h1>Более 300 реализованных проектов по строительству быстровозводимых объектов</h1>
+            </div>
+        </section>
+
+        <section id="competencies">
+            <div class="wrapper">
+                <h2 class="sr-only">Выполненные проекты</h2>
+
+                <div class="filters">
+                    <p>Отрасль</p>
+                    <ul>
+                        <li><a href="#projects">Все</a></li>
+                        <li><a href="#show-agro">Сельское хозяйство</a></li>
+                        <li><a href="#show-logistics">Логистика и склады</a></li>
+                        <li><a href="#show-trade">Торговые организации</a></li>
+                        <li><a href="#show-industry">Промышленность</a></li>
+                        <li class="tablet-filter"><a href="#show-sport">Спортивные организации</a></li>
+                        <li class="tablet-filter"><a href="#show-housing">Проживание и размещение людей</a></li>
+                        <li class="tablet-filter"><a href="#show-energy">Энергетика</a></li>
+                        <li class="desktop-filter"><a href="#show-auto">Автомобильный бизнес</a></li>
+                        <li class="desktop-filter"><a href="#show-office">Административные и офисные здания</a></li>
+                        <li class="desktop-filter"><a href="#show-medicine">Медицина и образование</a></li>
+                        <li class="desktop-filter"><a href="#show-roads">Дороги и мосты</a></li>
+                        <li class="desktop-filter"><a href="#show-defence">Оборонно-промышленный комплекс</a></li>
+                    </ul>
+                    <details class="more-filters">
+                        <summary class="more-button">
+                            <span class="expand">Показать все фильтры</span>
+                            <span class="collapse">Скрыть фильтры</span>
+                            <img class="button-arrow" src="images/arrow.svg" alt="" width="25" height="12">
+                        </summary>
+                        <ul>
+                            <li class="phone-filter"><a href="#show-sport">Спортивные организации</a></li>
+                            <li class="phone-filter"><a href="#show-housing">Проживание и размещение людей</a></li>
+                            <li class="phone-filter"><a href="#show-energy">Энергетика</a></li>
+                            <li><a href="#show-auto">Автомобильный бизнес</a></li>
+                            <li><a href="#show-office">Административные и офисные здания</a></li>
+                            <li><a href="#show-medicine">Медицина и образование</a></li>
+                            <li><a href="#show-roads">Дороги и мосты</a></li>
+                            <li><a href="#show-defence">Оборонно-промышленный комплекс</a></li>
+                        </ul>
+                    </details>
+                </div>
+                <p class="filter-result" id="show-agro">Сельское хозяйство <a href="#projects">Все проекты</a></p>
+                <p class="filter-result" id="show-logistics">Логистика и склады <a href="#projects">Все проекты</a></p>
+                <p class="filter-result" id="show-trade">Торговые организации <a href="#projects">Все проекты</a></p>
+                <p class="filter-result" id="show-industry">Промышленность <a href="#projects">Все проекты</a></p>
+                <p class="filter-result" id="show-housing">Проживание и размещение людей <a href="#projects">Все проекты</a></p>
+                <p class="filter-result" id="show-sport">Спортивные организации — пока нет проектов. <a href="#projects">Все проекты</a></p>
+                <p class="filter-result" id="show-energy">Энергетика — пока нет проектов. <a href="#projects">Все проекты</a></p>
+                <p class="filter-result" id="show-auto">Автомобильный бизнес — пока нет проектов. <a href="#projects">Все проекты</a></p>
+                <p class="filter-result" id="show-office">Административные и офисные здания — пока нет проектов. <a href="#projects">Все проекты</a></p>
+                <p class="filter-result" id="show-medicine">Медицина и образование — пока нет проектов. <a href="#projects">Все проекты</a></p>
+                <p class="filter-result" id="show-roads">Дороги и мосты — пока нет проектов. <a href="#projects">Все проекты</a></p>
+                <p class="filter-result" id="show-defence">Оборонно-промышленный комплекс — пока нет проектов. <a href="#projects">Все проекты</a></p>
+
+                <div class="project-list" id="projects">
+                    <article class="agro">
+                        <img class="project-image" src="images/pegas-agro.webp"
+                             alt="Производственные корпуса завода «Пегас Агро»" width="412" height="260" loading="lazy">
+                        <h3>Завод Пегас Агро</h3>
+                        <p>20 000 кв.м</p>
+                        <p>пгт. Стройкерамик, Самарская обл.</p>
+                    </article>
+
+                    <article class="industry">
+                        <img class="project-image" src="images/galvanizing-plant.webp"
+                             alt="Здание завода по горячему цинкованию" width="412" height="260" loading="lazy">
+                        <h3>Завод по горячему цинкованию металлоконструкций</h3>
+                        <p>13 000 кв.м</p>
+                        <p>г. Можайск, Московской обл.</p>
+                    </article>
+
+                    <article class="trade">
+                        <img class="project-image" src="images/exhibition-center.webp"
+                             alt="Здание торгово-выставочного центра в Оренбурге" width="412" height="260" loading="lazy">
+                        <h3>Торгово-выставочный центр</h3>
+                        <p>960 кв.м</p>
+                        <p>г. Оренбург</p>
+                    </article>
+
+                    <article class="agro">
+                        <img class="project-image" src="images/poultry-houses.webp"
+                             alt="Здания птицеводческого комплекса" width="412" height="260" loading="lazy">
+                        <h3>Птичники</h3>
+                        <p>12 000 кв.м</p>
+                        <p>с. Потьма, Пензенская обл.</p>
+                    </article>
+
+                    <article class="housing">
+                        <img class="project-image" src="images/barracks.webp"
+                             alt="Здание казарм в Оренбургской области" width="412" height="260" loading="lazy">
+                        <h3>Казармы</h3>
+                        <p>3 560 кв.м</p>
+                        <p>Оренбургская обл.</p>
+                    </article>
+
+                    <article class="logistics">
+                        <img class="project-image" src="images/hangars.webp"
+                             alt="Металлические конструкции ангаров" width="412" height="260" loading="lazy">
+                        <h3>Комплекс ангаров</h3>
+                        <p>3 240 кв.м</p>
+                        <p>с. Александровка, Грачевского р-на</p>
+                    </article>
+                </div>
+
+                <a class="more-button" href="https://steelmetrixx.ru/completed/">
+                    Показать ещё
+                    <img class="button-arrow" src="images/arrow.svg" alt="" width="25" height="12">
+                </a>
+            </div>
+        </section>
+
+        <div class="slogan">
+            <div class="wrapper">
+                <p>Ваше спокойствие от работы с надежным партнером</p>
+            </div>
+        </div>
+
+        <section id="about">
+            <div class="wrapper">
+                <h2>Лидеры отрасли выбирают нас</h2>
+                <p>
+                    В SteelMetriXX мы адаптируем наш подход к потребностям наших клиентов.
+                    Независимо от того, начинаете ли вы малый бизнес или являетесь крупной корпорацией,
+                    стремящейся расширить свою деятельность, мы — подходящая команда для вас.
+                </p>
+
+                <ul class="client-logos" aria-label="Логотипы заказчиков">
+                    <li>
+                        <img src="images/russkie-bliny.webp" alt="Русские блины"
+                             width="160" height="160" loading="lazy">
+                    </li>
+                    <li>
+                        <img src="images/stroylandiya.webp" alt="Стройландия"
+                             width="160" height="160" loading="lazy">
+                    </li>
+                    <li>
+                        <img src="images/buzulukskoe-moloko.webp" alt="Бузулукское молоко"
+                             width="160" height="160" loading="lazy">
+                    </li>
+                    <li>
+                        <img src="images/vektor.webp" alt="Вектор"
+                             width="160" height="160" loading="lazy">
+                    </li>
+                    <li>
+                        <img src="images/gzocm.webp" alt="ГЗОЦМ"
+                             width="160" height="160" loading="lazy">
+                    </li>
+                    <li>
+                        <img src="images/orenburgvtorchermet.webp" alt="Оренбургвторчермет"
+                             width="160" height="160" loading="lazy">
+                    </li>
+                    <li>
+                        <img src="images/preobrazhenskaya.webp" alt="Преображенская подстанция"
+                             width="160" height="160" loading="lazy">
+                    </li>
+                    <li>
+                        <img src="images/zastava.webp" alt="Застава"
+                             width="160" height="160" loading="lazy">
+                    </li>
+                    <li>
+                        <img src="images/nasha-ferma.webp" alt="Наша ферма"
+                             width="160" height="160" loading="lazy">
+                    </li>
+                    <li>
+                        <img src="images/avtosalon-2000.webp" alt="Автосалон 2000"
+                             width="160" height="160" loading="lazy">
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <section id="contacts">
+            <div class="wrapper">
+                <div class="contact-copy">
+                    <h2>Поможем реализовать ваш проект</h2>
+                    <p>Заполните форму и мы свяжемся с вами в течение рабочего дня.</p>
+                    <p>
+                        Наши технологи и проектировщики изучат ваши требования, предложат варианты
+                        технических решений и обоснуют их возможности и ограничения для принятия
+                        оптимального решения.
+                    </p>
+                    <p>
+                        Вы всегда можете получить бесплатную консультацию по телефону
+                        <a href="tel:+78003027479">8 800 302-74-79</a>, по почте
+                        <a href="mailto:info@steelmetrixx.ru">info@steelmetrixx.ru</a> или в <a href="https://t.me/steelmetrixxbot" target="_blank" rel="noopener">Telegram</a>.
+                    </p>
+                </div>
+
+                <form action="//httpbin.org/post" method="post">
+                    <p class="contact-required">Учебная форма. Вводите только вымышленные данные. * — обязательное поле.</p>
+                    <p>
+                        <label class="contact-label" for="name">Ваше имя *</label>
+                        <input type="text" id="name" name="name" placeholder="Например, Иван" required>
+                    </p>
+                    <p>
+                        <label class="contact-label" for="email">Электронная почта *</label>
+                        <input type="email" id="email" name="email" placeholder="ivan@example.com" required>
+                    </p>
+                    <p>
+                        <label class="contact-label" for="phone">Телефон</label>
+                        <input type="tel" id="phone" name="phone" placeholder="+7 900 123-45-67">
+                    </p>
+                    <p>
+                        <label class="contact-label" for="region">Регион</label>
+                        <input type="text" id="region" name="region" placeholder="Регион">
+                    </p>
+                    <p>
+                        <label class="contact-label" for="city">Город (населенный пункт) *</label>
+                        <input type="text" id="city" name="city" placeholder="Например, Москва" required>
+                    </p>
+                    <p>
+                        <label class="contact-label" for="industry">Отрасль *</label>
+                        <select id="industry" name="industry" required>
+                            <option value="">Выберите отрасль</option>
+                            <option>Сельское хозяйство</option>
+                            <option>Логистика и склады</option>
+                            <option>Торговые организации</option>
+                            <option>Промышленность</option>
+                            <option>Спортивные организации</option>
+                            <option>Проживание и размещение людей</option>
+                            <option>Энергетика</option>
+                            <option>Автомобильный бизнес</option>
+                            <option>Административные и офисные здания</option>
+                            <option>Медицина и образование</option>
+                            <option>Дороги и мосты</option>
+                            <option>Оборонно-промышленный комплекс</option>
+                        </select>
+                    </p>
+                    <p>
+                        <label class="contact-label" for="comment">Комментарий</label>
+                        <textarea id="comment" name="comment" rows="4" placeholder="Комментарий"></textarea>
+                    </p>
+                    <p class="form-consent">
+                        <input type="checkbox" id="consent" name="consent" value="yes" required>
+                        <label class="consent-label" for="consent">
+                            Соглашаюсь на обработку персональных данных согласно <a href="https://steelmetrixx.ru/policy/" target="_blank" rel="noopener">политике конфиденциальности</a>.
+                        </label>
+                    </p>
+                    <button type="submit">Отправить заявку</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="wrapper">
+            <div class="footer-main">
+                <div class="footer-brand">
+                    <p class="brand">
+                        <a class="brand-home" href="#home">
+                            <img class="brand-image" src="images/brand-footer.svg" alt="" width="260" height="52">
+                                <span class="sr-only">SteelMetriXX — главная страница</span>
+                        </a>
+                    </p>
+                    <ul class="footer-socials">
+                        <li>
+                            <a href="https://t.me/steelmetrixxbot" target="_blank" rel="noopener">
+                                <img class="footer-icon" src="images/telegram.svg" alt="" width="25" height="25">
+                                Telegram
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://www.youtube.com/@SteelMetriXX" target="_blank" rel="noopener">
+                                <img class="footer-icon" src="images/youtube.svg" alt="" width="25" height="25">
+                                YouTube
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+
+                <nav aria-label="Меню в подвале">
+                    <ul>
+                        <li><a href="#about">О компании</a></li>
+                        <li><a href="https://steelmetrixx.ru/technology/">Производственные технологии</a></li>
+                        <li><a class="accent-link" href="#competencies">Выполненные проекты</a></li>
+                        <li><a href="#contacts">Контакты</a></li>
+                        <li><a href="demo.html">Анимации</a></li>
+                        <li><a href="grid.html">CSS Grid</a></li>
+                    </ul>
+                </nav>
+
+                <address>
+                    <a class="accent-link footer-phone" href="tel:+78003027479">8 (800) 302-74-79</a>
+                    <p>Звонок по России бесплатный</p>
+                    <a href="mailto:info@steelmetrixx.ru">
+                        <img class="footer-icon" src="images/mail.svg" alt="" width="25" height="25">
+                        info@steelmetrixx.ru
+                    </a>
+                    <p>
+                        <img class="footer-icon" src="images/location.svg" alt="" width="25" height="25">
+                        Оренбургская область, Оренбургский район, поселок Пригородный, ул. Зерновая, 2
+                    </p>
+                </address>
+            </div>
+
+            <div class="footer-meta">
+                <p><a href="https://steelmetrixx.ru/policy/" target="_blank" rel="noopener">Политика конфиденциальности</a></p>
+                <p><a href="https://steelmetrixx.ru/upload/presentation.pdf" target="_blank" rel="noopener">Презентация компании (PDF)</a></p>
+                <p><small>© ООО «SteelMetriXX» 2023</small></p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,249 @@
+::selection {
+    color: #ffffff;
+    background-color: #98401f;
+}
+
+.filter-result {
+    display: none;
+}
+
+.filter-result:target {
+    display: block;
+}
+
+.filter-result a {
+    --link-underline: currentColor;
+}
+
+.filter-result:target ~ .project-list article {
+    display: none;
+}
+
+#show-agro:target ~ .project-list .agro,
+#show-industry:target ~ .project-list .industry,
+#show-trade:target ~ .project-list .trade,
+#show-housing:target ~ .project-list .housing,
+#show-logistics:target ~ .project-list .logistics {
+    display: block;
+}
+
+.filters li > a:visited {
+    color: var(--text);
+}
+
+#competencies:not(:has(.filter-result:target)) .filters a[href="#projects"],
+#competencies:has(#show-agro:target) .filters a[href="#show-agro"],
+#competencies:has(#show-logistics:target) .filters a[href="#show-logistics"],
+#competencies:has(#show-trade:target) .filters a[href="#show-trade"],
+#competencies:has(#show-industry:target) .filters a[href="#show-industry"],
+#competencies:has(#show-housing:target) .filters a[href="#show-housing"],
+#competencies:has(#show-sport:target) .filters a[href="#show-sport"],
+#competencies:has(#show-energy:target) .filters a[href="#show-energy"],
+#competencies:has(#show-auto:target) .filters a[href="#show-auto"],
+#competencies:has(#show-office:target) .filters a[href="#show-office"],
+#competencies:has(#show-medicine:target) .filters a[href="#show-medicine"],
+#competencies:has(#show-roads:target) .filters a[href="#show-roads"],
+#competencies:has(#show-defence:target) .filters a[href="#show-defence"] {
+    color: var(--white);
+    background-color: var(--text);
+}
+
+main a.more-button:visited {
+    color: var(--white);
+}
+
+main a:link {
+    text-underline-offset: 0.2em;
+}
+
+main a:visited {
+    color: #773750;
+}
+
+#contacts a:visited,
+.gallery-open:visited {
+    color: var(--white);
+}
+
+a,
+button {
+    transition: border-color 180ms ease, color 180ms ease, background-color 180ms ease, box-shadow 180ms ease,
+        transform 180ms ease, text-decoration-color 180ms ease;
+}
+
+a:not(.gallery-open, .skip-link, .brand-home) {
+    text-decoration-line: underline;
+    text-decoration-color: var(--link-underline, transparent);
+    text-underline-offset: 0.2em;
+}
+
+#contacts a,
+.painting a,
+.dashboard-menu a,
+a:hover,
+a:focus-visible {
+    --link-underline: currentColor;
+}
+
+a:active {
+    text-decoration-thickness: 0.2em;
+}
+
+a:focus,
+summary:focus,
+button:focus,
+input:focus,
+select:focus,
+textarea:focus {
+    outline: 0.3rem solid #135eb5;
+    outline-offset: 0.3rem;
+    box-shadow: 0 0 0 0.3rem #ffffff;
+}
+
+button:enabled {
+    cursor: pointer;
+}
+
+button:enabled:hover {
+    color: var(--white);
+    background-color: #98401f;
+    border-color: #98401f;
+    box-shadow: 0 0.4rem 1rem rgba(0, 0, 0, 0.25);
+    transform: scale(1.02) rotate(-1deg);
+}
+
+button:enabled:active {
+    transform: scale(0.98);
+}
+
+form input:not([type="radio"]):not([type="checkbox"]),
+form select,
+form textarea {
+    font-family: inherit;
+    font-size: 1.6rem;
+    line-height: 1.35;
+}
+
+form input::placeholder,
+form textarea::placeholder {
+    color: #626262;
+    opacity: 1;
+}
+
+#contacts input:placeholder-shown,
+#contacts textarea:placeholder-shown {
+    background-color: #fcfaf8;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    a,
+    button {
+        transition: none;
+    }
+
+    button:enabled:hover,
+    button:enabled:active {
+        transform: none;
+    }
+}
+
+.registration-page .footer-brand .brand {
+    display: flex;
+    align-items: center;
+    min-height: 12rem;
+    padding-inline: 2.5rem;
+}
+
+.registration-page .footer-brand .brand-image {
+    width: 14rem;
+    max-width: 66%;
+    transform: rotate(30deg) scale(1.5) skew(8deg, -6deg);
+}
+
+.registration-field:focus-within > label,
+.registration-field:focus-within .choice-title {
+    color: #134e8a;
+    text-decoration: underline;
+}
+
+.registration-form input:required {
+    border-left: 0.35rem solid #98401f;
+}
+
+.registration-choices input:checked + label {
+    color: #98401f;
+    font-weight: 700;
+}
+
+.exercise {
+    max-width: 72rem;
+}
+
+.selector-form {
+    padding: clamp(1rem, 3vw, 2.6rem);
+    border: 1px solid var(--border);
+}
+
+.selector-form dl {
+    margin: 0 0 1.8rem;
+}
+
+.selector-form dt {
+    font-weight: 700;
+}
+
+.selector-form dt::first-letter {
+    color: #98401f;
+    font-size: 2.3rem;
+}
+
+.selector-form dd {
+    margin: 0.5rem 0 1.2rem;
+}
+
+.selector-form dd::before {
+    margin-right: 0.5rem;
+    content: "🛈";
+}
+
+.selector-form fieldset {
+    min-width: 0;
+    margin: 0 0 1.8rem;
+    padding: 1.2rem;
+    border: 1px solid var(--border);
+}
+
+.selector-form legend {
+    padding-inline: 0.6rem;
+    font-weight: 700;
+}
+
+.checklist-options {
+    margin: 0;
+    padding-left: 2rem;
+}
+
+.checklist-options li {
+    padding: 0.5rem 0.6rem;
+}
+
+.checklist-options li::marker {
+    color: #98401f;
+}
+
+.checklist-options li:nth-child(even) {
+    background-color: #f1f1f1;
+}
+
+.checklist-options li:nth-child(odd) {
+    background-color: var(--white);
+}
+
+.checklist-options label {
+    padding-left: 0.5rem;
+}
+
+.checklist-options input:checked + label {
+    font-weight: 700;
+    text-decoration: line-through;
+}

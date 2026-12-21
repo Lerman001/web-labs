@@ -1,0 +1,88 @@
+.skip-link {
+    position: fixed;
+    z-index: 5;
+    top: 1rem;
+    left: 1rem;
+    max-width: calc(100% - 2rem);
+    padding: 0.8rem 1.2rem;
+    color: var(--white);
+    background-color: var(--dark);
+    transform: translateY(calc(-100% - 2rem));
+}
+
+.skip-link:focus {
+    transform: none;
+}
+
+.accent-link {
+    color: #a63f1a;
+}
+
+footer .accent-link {
+    color: #ff9f72;
+}
+
+.slogan,
+#about h2 {
+    color: #823517;
+}
+
+.hero h1 {
+    width: fit-content;
+    padding: 0.7rem 1.4rem;
+    color: var(--white);
+    background-color: rgba(15, 15, 15, 0.82);
+    background-image: none;
+    background-clip: border-box;
+}
+
+.contact-label {
+    display: block;
+    margin-bottom: 0.6rem;
+    font-weight: 600;
+}
+
+.contact-required {
+    margin-bottom: 1.2rem;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+.registration-form input[type="date"],
+.registration-form input[type="password"],
+select,
+textarea {
+    border-color: #6e6e6e;
+}
+
+a:focus-visible,
+summary:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+    outline: 0.3rem solid #135eb5;
+    outline-offset: 0.3rem;
+    box-shadow: 0 0 0 0.3rem #ffffff;
+}
+
+.gallery-open:focus-visible {
+    outline-color: #ffffff;
+    box-shadow: 0 0 0 0.3rem #1a1a1a;
+}
+
+@media (forced-colors: active) {
+    a:focus-visible,
+    summary:focus-visible,
+    button:focus-visible,
+    input:focus-visible,
+    select:focus-visible,
+    textarea:focus-visible {
+        outline-color: Highlight;
+    }
+}
+
+.registration-form input:required {
+    border-left-color: #98401f;
+}

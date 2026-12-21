@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Grid — SteelMetriXX</title>
+    <link rel="stylesheet" href="css/normalize.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/grid.css">
+    <link rel="stylesheet" href="css/states.css">
+</head>
+<body class="grid-page" id="home">
+    <header>
+        <div class="wrapper">
+            <p class="brand">
+                <a class="brand-home" href="index.html#home">
+                    <img class="brand-image" src="images/brand-header.svg" alt="SteelMetriXX — главная страница" width="260" height="52">
+                </a>
+            </p>
+            <nav class="wide-nav">
+                <ul>
+                    <li><a class="accent-link" href="index.html#home">Главная</a></li>
+                    <li><a class="accent-link" href="index.html#competencies">Компетенции</a></li>
+                    <li><a href="index.html#about">О компании</a></li>
+                    <li><a href="index.html#contacts">Контакты</a></li>
+                    <li><a href="form.html">Форма</a></li>
+                </ul>
+            </nav>
+            <a class="accent-link header-phone" href="tel:+78003027479">8 800 302 74 79</a>
+            <details class="mobile-menu">
+                <summary><span class="sr-only">Меню</span></summary>
+                <nav>
+                    <ul>
+                        <li><a class="accent-link" href="index.html#home">Главная</a></li>
+                        <li><a class="accent-link" href="index.html#competencies">Компетенции</a></li>
+                        <li><a href="index.html#about">О компании</a></li>
+                        <li><a href="index.html#contacts">Контакты</a></li>
+                        <li><a href="form.html">Форма</a></li>
+                    </ul>
+                </nav>
+            </details>
+        </div>
+    </header>
+
+    <main class="wrapper">
+        <h1>CSS Grid</h1>
+
+        <section id="mondrian">
+            <h2>Композиция Мондриана</h2>
+            <figure class="painting">
+                <div class="mondrian"
+>
+                    <div class="mondrian-top"></div>
+                    <div class="mondrian-left"></div>
+                    <div class="mondrian-red"></div>
+                    <div class="mondrian-blue"></div>
+                    <div class="mondrian-bottom"></div>
+                    <div class="mondrian-right"></div>
+                    <div class="mondrian-yellow"></div>
+                </div>
+                <figcaption>
+                    Пит Мондриан, «Композиция с красным, синим и жёлтым», 1930.
+                    <a href="https://collection.kunsthaus.ch/multimedia/5/2455-en.pdf">Оригинал в Kunsthaus Zürich</a>
+                </figcaption>
+            </figure>
+        </section>
+
+        <section id="dashboard">
+            <h2>Панель проектов</h2>
+            <p class="dashboard-note">Учебные данные</p>
+
+            <div class="dashboard">
+                <aside class="dashboard-menu">
+                    <nav>
+                        <ul>
+                            <li><a href="#project-months">По месяцам</a></li>
+                            <li><a href="#project-industries">Отрасли и регионы</a></li>
+                            <li><a href="#project-area">Площадь и план</a></li>
+                        </ul>
+                    </nav>
+                </aside>
+
+                <div class="dashboard-charts">
+                    <figure class="chart chart-wide" id="project-months">
+                        <figcaption>Количество проектов по месяцам</figcaption>
+                        <img src="images/charts/projects-by-month.svg" width="792" height="180"
+                             alt="Январь — 4, февраль — 6, март — 5, апрель — 8, май — 7, июнь — 10.">
+                    </figure>
+
+                    <figure class="chart" id="project-industries">
+                        <figcaption>Проекты по отраслям</figcaption>
+                        <img src="images/charts/projects-by-industry.svg" width="360" height="180"
+                             alt="Склады — 16, промышленность — 14, АПК — 10.">
+                    </figure>
+
+                    <figure class="chart">
+                        <figcaption>Статус работ</figcaption>
+                        <img src="images/charts/project-status.svg" width="360" height="180"
+                             alt="Завершено 24 проекта, в работе 11, в плане 5.">
+                    </figure>
+
+                    <figure class="chart">
+                        <figcaption>Проекты по регионам</figcaption>
+                        <img src="images/charts/projects-by-region.svg" width="360" height="180"
+                             alt="На Урале — 12, в Центре — 17, в Поволжье — 11.">
+                    </figure>
+
+                    <figure class="chart chart-half" id="project-area">
+                        <figcaption>Площадь объектов, тыс. м²</figcaption>
+                        <img src="images/charts/project-area.svg" width="360" height="180"
+                             alt="С января по июнь — 7, 12, 10, 19, 17 и 25 тысяч квадратных метров.">
+                    </figure>
+
+                    <figure class="chart chart-half">
+                        <figcaption>План и факт по кварталам</figcaption>
+                        <img src="images/charts/project-plan.svg" width="360" height="180"
+                             alt="Первый квартал: план 14, факт 15. Второй квартал: план 26, факт 25.">
+                    </figure>
+                </div>
+            </div>
+        </section>
+
+        <section id="gallery">
+            <h2>Галерея проектов</h2>
+            <div class="project-gallery">
+                <div class="gallery-tile">
+                    <img src="images/pegas-agro.webp" width="412" height="260" alt="Завод «Пегас Агро»" loading="lazy">
+                    <a class="gallery-open" href="images/pegas-agro.webp">Открыть фото</a>
+                </div>
+                <div class="gallery-tile">
+                    <img src="images/galvanizing-plant.webp" width="412" height="260" alt="Завод по горячему цинкованию" loading="lazy">
+                    <a class="gallery-open" href="images/galvanizing-plant.webp">Открыть фото</a>
+                </div>
+                <div class="gallery-tile">
+                    <img src="images/exhibition-center.webp" width="412" height="260" alt="Торгово-выставочный центр в Оренбурге" loading="lazy">
+                    <a class="gallery-open" href="images/exhibition-center.webp">Открыть фото</a>
+                </div>
+                <div class="gallery-tile">
+                    <img src="images/poultry-houses.webp" width="412" height="260" alt="Птицеводческий комплекс" loading="lazy">
+                    <a class="gallery-open" href="images/poultry-houses.webp">Открыть фото</a>
+                </div>
+                <div class="gallery-tile">
+                    <img src="images/barracks.webp" width="412" height="260" alt="Казармы в Оренбургской области" loading="lazy">
+                    <a class="gallery-open" href="images/barracks.webp">Открыть фото</a>
+                </div>
+                <div class="gallery-tile">
+                    <img src="images/hangars.webp" width="412" height="260" alt="Комплекс ангаров" loading="lazy">
+                    <a class="gallery-open" href="images/hangars.webp">Открыть фото</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="wrapper">
+            <div class="footer-main">
+                <div class="footer-brand">
+                    <p class="brand">
+                        <a class="brand-home" href="index.html#home">
+                            <img class="brand-image" src="images/brand-footer.svg" alt="SteelMetriXX — главная страница" width="260" height="52">
+                        </a>
+                    </p>
+                    <ul class="footer-socials">
+                        <li>
+                            <a href="https://t.me/steelmetrixxbot" target="_blank" rel="noopener">
+                                <img class="footer-icon" src="images/telegram.svg" alt="" width="25" height="25">
+                                Telegram
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://www.youtube.com/@SteelMetriXX" target="_blank" rel="noopener">
+                                <img class="footer-icon" src="images/youtube.svg" alt="" width="25" height="25">
+                                YouTube
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+
+                <nav>
+                    <ul>
+                        <li><a href="index.html#about">О компании</a></li>
+                        <li><a href="https://steelmetrixx.ru/technology/">Производственные технологии</a></li>
+                        <li><a class="accent-link" href="index.html#competencies">Выполненные проекты</a></li>
+                        <li><a href="index.html#contacts">Контакты</a></li>
+                        <li><a href="demo.html">Анимации</a></li>
+                        <li><a href="grid.html">CSS Grid</a></li>
+                    </ul>
+                </nav>
+
+                <address>
+                    <a class="accent-link footer-phone" href="tel:+78003027479">8 (800) 302-74-79</a>
+                    <p>Звонок по России бесплатный</p>
+                    <a href="mailto:info@steelmetrixx.ru">
+                        <img class="footer-icon" src="images/mail.svg" alt="" width="25" height="25">
+                        info@steelmetrixx.ru
+                    </a>
+                    <p>
+                        <img class="footer-icon" src="images/location.svg" alt="" width="25" height="25">
+                        Оренбургская область, Оренбургский район, поселок Пригородный, ул. Зерновая, 2
+                    </p>
+                </address>
+            </div>
+
+            <div class="footer-meta">
+                <p><a href="https://steelmetrixx.ru/policy/" target="_blank" rel="noopener">Политика конфиденциальности</a></p>
+                <p><a href="https://steelmetrixx.ru/upload/presentation.pdf" target="_blank" rel="noopener">Презентация компании (PDF)</a></p>
+                <p><small>© ООО «SteelMetriXX» 2023</small></p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

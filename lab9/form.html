@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Регистрация — SteelMetriXX</title>
+    <link rel="stylesheet" href="css/normalize.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/form.css">
+    <link rel="stylesheet" href="css/states.css">
+</head>
+<body class="registration-page" id="home">
+    <header>
+        <div class="wrapper">
+            <p class="brand">
+                <a class="brand-home" href="index.html#home">
+                    <img class="brand-image" src="images/brand-header.svg" alt="SteelMetriXX — главная страница" width="260" height="52">
+                </a>
+            </p>
+            <nav class="wide-nav">
+                <ul>
+                    <li><a class="accent-link" href="index.html#home">Главная</a></li>
+                    <li><a class="accent-link" href="index.html#competencies">Компетенции</a></li>
+                    <li><a href="index.html#about">О компании</a></li>
+                    <li><a href="index.html#contacts">Контакты</a></li>
+                    <li><a href="form.html">Форма</a></li>
+                </ul>
+            </nav>
+            <a class="accent-link header-phone" href="tel:+78003027479">8 800 302 74 79</a>
+            <details class="mobile-menu">
+                <summary><span class="sr-only">Меню</span></summary>
+                <nav>
+                    <ul>
+                        <li><a class="accent-link" href="index.html#home">Главная</a></li>
+                        <li><a class="accent-link" href="index.html#competencies">Компетенции</a></li>
+                        <li><a href="index.html#about">О компании</a></li>
+                        <li><a href="index.html#contacts">Контакты</a></li>
+                        <li><a href="form.html">Форма</a></li>
+                    </ul>
+                </nav>
+            </details>
+        </div>
+    </header>
+
+    <main class="wrapper">
+        <h1>Регистрация</h1>
+        <form class="registration-form" action="//httpbin.org/post" method="post">
+            <p class="required-note">* — обязательное поле. Для проверки вводите вымышленные данные.</p>
+            <fieldset>
+                <legend>Личная информация</legend>
+                <div class="registration-field">
+                    <label for="register-name">Имя *</label>
+                    <input type="text" id="register-name" name="name" placeholder="Например, Иван"
+                           autocomplete="given-name" required>
+                </div>
+                <div class="registration-field">
+                    <label for="birth-date">Дата рождения</label>
+                    <input type="date" id="birth-date" name="birth_date" autocomplete="bday">
+                </div>
+                <div class="registration-field">
+                    <p class="choice-title" id="gender-label">Пол</p>
+                    <div class="registration-choices">
+                        <div>
+                            <input type="radio" id="gender-woman" name="gender" value="woman">
+                            <label for="gender-woman">Женский</label>
+                        </div>
+                        <div>
+                            <input type="radio" id="gender-man" name="gender" value="man">
+                            <label for="gender-man">Мужской</label>
+                        </div>
+                        <div>
+                            <input type="radio" id="gender-other" name="gender" value="" checked>
+                            <label for="gender-other">Не указывать</label>
+                        </div>
+                    </div>
+                </div>
+                <div class="registration-field">
+                    <label for="register-password">Пароль *</label>
+                    <input type="password" id="register-password" name="password"
+                           placeholder="Минимум 8 символов" autocomplete="new-password" minlength="8" required>
+                </div>
+            </fieldset>
+            <fieldset>
+                <legend>Контактные данные</legend>
+                <div class="registration-field">
+                    <label for="register-email">Электронная почта *</label>
+                    <input type="email" id="register-email" name="email" placeholder="ivan@example.com"
+                           autocomplete="email" required>
+                </div>
+                <div class="registration-field">
+                    <label for="register-phone">Телефон</label>
+                    <input type="tel" id="register-phone" name="phone" placeholder="+7 900 123-45-67"
+                           autocomplete="tel">
+                </div>
+                <div class="registration-field">
+                    <label for="contact-time">Удобное время для связи</label>
+                    <select id="contact-time" name="contact_time">
+                        <option value="">Выберите интервал</option>
+                        <option value="morning">Утро</option>
+                        <option value="day">День</option>
+                        <option value="evening">Вечер</option>
+                        <option value="night">Ночь</option>
+                    </select>
+                </div>
+            </fieldset>
+            <div class="registration-actions">
+                <button type="submit"><span>→</span> Отправить</button>
+                <button class="reset-button" type="reset"><span>↺</span> Сбросить</button>
+            </div>
+        </form>
+
+        <section class="exercise">
+            <h2 id="exercise-title">Псевдоклассы и псевдоэлементы</h2>
+            <form class="selector-form">
+                <dl>
+                    <dt>Псевдокласс</dt>
+                    <dd>Выбирает элемент по его состоянию или месту в разметке.</dd>
+                    <dt>Псевдоэлемент</dt>
+                    <dd>Позволяет оформить часть элемента или добавить декоративное содержимое.</dd>
+                </dl>
+                <fieldset>
+                    <legend>Псевдоэлементы</legend>
+                    <ul class="checklist-options">
+                        <li>
+                            <input type="checkbox" id="example-before" name="examples" value="before" checked>
+                            <label for="example-before">::before</label>
+                        </li>
+                        <li>
+                            <input type="checkbox" id="example-after" name="examples" value="after" checked>
+                            <label for="example-after">::after</label>
+                        </li>
+                        <li>
+                            <input type="checkbox" id="example-placeholder" name="examples" value="placeholder" checked>
+                            <label for="example-placeholder">::placeholder</label>
+                        </li>
+                        <li>
+                            <input type="checkbox" id="example-marker" name="examples" value="marker" checked>
+                            <label for="example-marker">::marker</label>
+                        </li>
+                        <li>
+                            <input type="checkbox" id="example-selection" name="examples" value="selection" checked>
+                            <label for="example-selection">::selection</label>
+                        </li>
+                        <li>
+                            <input type="checkbox" id="example-first-letter" name="examples" value="first-letter" checked>
+                            <label for="example-first-letter">::first-letter</label>
+                        </li>
+                        <li>
+                            <input type="checkbox" id="example-first-line" name="examples" value="first-line">
+                            <label for="example-first-line">::first-line</label>
+                        </li>
+                    </ul>
+                </fieldset>
+                <fieldset>
+                    <legend>Псевдоклассы</legend>
+                    <ul class="checklist-options">
+                        <li>
+                            <input type="checkbox" id="example-root" name="examples" value="root" checked>
+                            <label for="example-root">:root</label>
+                        </li>
+                        <li>
+                            <input type="checkbox" id="example-link" name="examples" value="link" checked>
+                            <label for="example-link">:link</label>
+                        </li>
+                        <li>
+                            <input type="checkbox" id="example-visited" name="examples" value="visited" checked>
+                            <label for="example-visited">:visited</label>
+                        </li>
+                        <li>
+                            <input type="checkbox" id="example-hover" name="examples" value="hover" checked>
+                            <label for="example-hover">:hover</label>
+                        </li>
+                        <li>
+                            <input type="checkbox" id="example-active" name="examples" value="active" checked>
+                            <label for="example-active">:active</label>
+                        </li>
+                        <li>
+                            <input type="checkbox" id="example-focus" name="examples" value="focus" checked>
+                            <label for="example-focus">:focus</label>
+                        </li>
+                        <li>
+                            <input type="checkbox" id="example-focus-within" name="examples" value="focus-within" checked>
+                            <label for="example-focus-within">:focus-within</label>
+                        </li>
+                        <li>
+                            <input type="checkbox" id="example-checked" name="examples" value="checked" checked>
+                            <label for="example-checked">:checked</label>
+                        </li>
+                        <li>
+                            <input type="checkbox" id="example-required" name="examples" value="required" checked>
+                            <label for="example-required">:required</label>
+                        </li>
+                        <li>
+                            <input type="checkbox" id="example-disabled" name="examples" value="disabled">
+                            <label for="example-disabled">:disabled</label>
+                        </li>
+                        <li>
+                            <input type="checkbox" id="example-enabled" name="examples" value="enabled" checked>
+                            <label for="example-enabled">:enabled</label>
+                        </li>
+                        <li>
+                            <input type="checkbox" id="example-placeholder-shown" name="examples" value="placeholder-shown" checked>
+                            <label for="example-placeholder-shown">:placeholder-shown</label>
+                        </li>
+                        <li>
+                            <input type="checkbox" id="example-nth-child" name="examples" value="nth-child" checked>
+                            <label for="example-nth-child">:nth-child</label>
+                        </li>
+                        <li>
+                            <input type="checkbox" id="example-last-child" name="examples" value="last-child" checked>
+                            <label for="example-last-child">:last-child</label>
+                        </li>
+                        <li>
+                            <input type="checkbox" id="example-focus-visible" name="examples" value="focus-visible" checked>
+                            <label for="example-focus-visible">:focus-visible</label>
+                        </li>
+                        <li>
+                            <input type="checkbox" id="example-not" name="examples" value="not" checked>
+                            <label for="example-not">:not</label>
+                        </li>
+                        <li>
+                            <input type="checkbox" id="example-target" name="examples" value="target" checked>
+                            <label for="example-target">:target</label>
+                        </li>
+                        <li>
+                            <input type="checkbox" id="example-has" name="examples" value="has" checked>
+                            <label for="example-has">:has</label>
+                        </li>
+                        <li>
+                            <input type="checkbox" id="example-first-of-type" name="examples" value="first-of-type">
+                            <label for="example-first-of-type">:first-of-type</label>
+                        </li>
+                    </ul>
+                </fieldset>
+                <button class="reset-button" type="reset">Восстановить отметки</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <div class="wrapper">
+            <div class="footer-main">
+                <div class="footer-brand">
+                    <p class="brand">
+                        <a class="brand-home" href="index.html#home">
+                            <img class="brand-image" src="images/brand-footer.svg" alt="SteelMetriXX — главная страница" width="260" height="52">
+                        </a>
+                    </p>
+                    <ul class="footer-socials">
+                        <li>
+                            <a href="https://t.me/steelmetrixxbot" target="_blank" rel="noopener">
+                                <img class="footer-icon" src="images/telegram.svg" alt="" width="25" height="25">
+                                Telegram
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://www.youtube.com/@SteelMetriXX" target="_blank" rel="noopener">
+                                <img class="footer-icon" src="images/youtube.svg" alt="" width="25" height="25">
+                                YouTube
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+
+                <nav>
+                    <ul>
+                        <li><a href="index.html#about">О компании</a></li>
+                        <li><a href="https://steelmetrixx.ru/technology/">Производственные технологии</a></li>
+                        <li><a class="accent-link" href="index.html#competencies">Выполненные проекты</a></li>
+                        <li><a href="index.html#contacts">Контакты</a></li>
+                        <li><a href="demo.html">Анимации</a></li>
+                        <li><a href="grid.html">CSS Grid</a></li>
+                    </ul>
+                </nav>
+
+                <address>
+                    <a class="accent-link footer-phone" href="tel:+78003027479">8 (800) 302-74-79</a>
+                    <p>Звонок по России бесплатный</p>
+                    <a href="mailto:info@steelmetrixx.ru">
+                        <img class="footer-icon" src="images/mail.svg" alt="" width="25" height="25">
+                        info@steelmetrixx.ru
+                    </a>
+                    <p>
+                        <img class="footer-icon" src="images/location.svg" alt="" width="25" height="25">
+                        Оренбургская область, Оренбургский район, поселок Пригородный, ул. Зерновая, 2
+                    </p>
+                </address>
+            </div>
+
+            <div class="footer-meta">
+                <p><a href="https://steelmetrixx.ru/policy/" target="_blank" rel="noopener">Политика конфиденциальности</a></p>
+                <p><a href="https://steelmetrixx.ru/upload/presentation.pdf" target="_blank" rel="noopener">Презентация компании (PDF)</a></p>
+                <p><small>© ООО «SteelMetriXX» 2023</small></p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
